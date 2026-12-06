@@ -1,6 +1,26 @@
 {
- "updatedAt": "2026-12-06T00:07:16.756Z",
+ "updatedAt": "2026-12-06T07:35:54.398Z",
  "items": [
+  {
+   "title": "ラーメン一期一会 (@ramen151e) on X",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8tUlNyeTJJaUQ3NHlQdXplcW9FTUZSUF9vV0FzbUJXNWp6a0J5NjlGZ3E0ampkbW9KVVA4?oc=5",
+   "source": "Howl.Link",
+   "date": "2026-12-06T00:38:17.000Z",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiO0FVX3lxTE8tUlNyeTJJaUQ3NHlQdXplcW9FTUZSUF9vV0FzbUJXNWp6a0J5NjlGZ3E0ampkbW9KVVA4?oc=5\" target=\"_blank\">ラーメン一期一会 (@ramen151e) on X</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Howl.Link</font>",
+   "tag": "その他",
+   "local": false,
+   "query": "会津若松 出店"
+  },
+  {
+   "title": "【墨田区】亀沢2丁目の「和食KARIYA」が閉店していました。",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA3QkdSQkktLXM3dVU4OVFwSFhQajV0TnJtcjhjNXB6RERIMHNJeVFRdmRZWHFDNEVvNmdfQ1l4SDE1cHludDBZTE5BRmFGVk9ER1hlczJ3TTU?oc=5",
+   "source": "号外NET 墨田区",
+   "date": "2026-12-05T23:01:04.000Z",
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTFA3QkdSQkktLXM3dVU4OVFwSFhQajV0TnJtcjhjNXB6RERIMHNJeVFRdmRZWHFDNEVvNmdfQ1l4SDE1cHludDBZTE5BRmFGVk9ER1hlczJ3TTU?oc=5\" target=\"_blank\">【墨田区】亀沢2丁目の「和食KARIYA」が閉店していました。</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">号外NET 墨田区</font>",
+   "tag": "閉店",
+   "local": false,
+   "query": "会津若松 移転"
+  },
   {
    "title": "【足立区】竹の塚に「築地日本海」がリニューアルオープン！12月11日・12日は人気の寿司盛り合わせが半額に！",
    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1BUmZLZ05sbHBPaVNNaDhlOWx4QW5uNU00SXc2YjVEZFdQd3dwbndBZUdndXV6aUVKMDRv?oc=5",
@@ -1525,26 +1545,6 @@
     "lng": 139.929626,
     "place": "市町"
    }
-  },
-  {
-   "title": "１１経営体に認定証授与 若松 ２０２６年産アイヅ・ライス",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE82NFZEY1lDNER4LWZkeDJYVnBoVlI1el9iSTBUaW12cEZMNFdPS0pRbzJ1eW52RVJiYk1Xa09pRW5vOVNZenBxYWRPNA?oc=5",
-   "source": "47NEWS",
-   "date": "2026-11-29T20:14:00.000Z",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE82NFZEY1lDNER4LWZkeDJYVnBoVlI1el9iSTBUaW12cEZMNFdPS0pRbzJ1eW52RVJiYk1Xa09pRW5vOVNZenBxYWRPNA?oc=5\" target=\"_blank\">１１経営体に認定証授与 若松 ２０２６年産アイヅ・ライス</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">47NEWS</font>",
-   "tag": "その他",
-   "local": true,
-   "query": "会津若松店 オープニング"
-  },
-  {
-   "title": "会津で人気映画鑑賞を ＳＩＮＧ ＳＩＮＧ 栄光のバックホーム ―若松、６日―",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBFazhtWkpjYlk1aUdOS0hFYkRvd055azh5dWxtTnl3em1iTTRiakwzRkE0OWNoYU8zWjhXSEpkZ21MZi1HYmdLaENRcw?oc=5",
-   "source": "47NEWS",
-   "date": "2026-11-29T20:12:00.000Z",
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTFBFazhtWkpjYlk1aUdOS0hFYkRvd055azh5dWxtTnl3em1iTTRiakwzRkE0OWNoYU8zWjhXSEpkZ21MZi1HYmdLaENRcw?oc=5\" target=\"_blank\">会津で人気映画鑑賞を ＳＩＮＧ ＳＩＮＧ 栄光のバックホーム ―若松、６日―</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">47NEWS</font>",
-   "tag": "その他",
-   "local": true,
-   "query": "会津若松店 オープニング"
   }
  ]
 }
